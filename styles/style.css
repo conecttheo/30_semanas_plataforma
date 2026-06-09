@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #111111;
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* Cabeçalho */
+.header {
+    height: 120px;
+    background: #1a1a1a;
+    border: 1px solid #2b2b2b;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.08);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header-logo {
+    width: 220px;
+}
+
+.header-logo img {
+    height: 130px;
+    width: auto;
+    margin-left: 20px;
+}
+
+.header-title {
+    flex: 1;
+    text-align: center;
+}
+
+.header-title h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: white;
+}
+
+.header-actions {
+    width: 220px;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+}
+
+.theme-toggle {
+    width: 48px;
+    height: 48px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #ffffff;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 20px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,.1);
+
+    transition: all .3s;
+}
+
+.theme-toggle:hover {
+    transform: rotate(15deg);
+}
+
+/* Layout principal */
+.container {
+    display: flex;
+    gap: 25px;
+}
+
+/* Menu lateral */
+.sidebar {
+    width: 240px;
+    min-height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #1a1a1a;
+    border: 1px solid #252830;
+    border-radius: 20px;
+
+    padding: 18px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+
+    padding-top: 20px;
+    border-top: 1px solid #252830;
+
+    text-align: center;
+}
+
+.sidebar-footer p {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.sidebar-footer span {
+    color: #8a8f98;
+    font-size: 12px;
+}
+
+
+/* Botões laterais */
+.btn-menu {
+    height: 50px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 999px;
+
+    background: #f5690b;
+    color: white;
+
+    font-size: 15px;
+    cursor: pointer;
+
+    transition: all .3s ease;
+}
+
+.btn-menu:hover {
+    background: #262626;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Conteúdo */
+.content {
+    flex: 1;
+
+    background: #1a1a1a;
+    border: 1px solid #2b2b2b;
+    border-radius: 20px;
+
+    padding: 40px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+/* Cards */
+.card {
+    width: 300px;
+    height: 280px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #202020;
+    border: 1px solid #2b2b2b;
+    border-radius: 16px;
+
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #f5690b;
+}
+
+.card-body {
+    height: 220px;
+    flex: 1;
+    overflow: hidden;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+.card-footer {
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #2b2b2b;
+}
+
+/* Botão dos cards */
+.btn-card {
+    width: 160px;
+    height: 50px;
+
+    border: none;
+    border-radius: 999px;
+
+    background: #f5690b;
+    color: #111;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.btn-card:hover {
+    background: #f5690b;
+    transform: scale(1.05);
+}
+
+/*Light mode*/
+.dark-mode {
+    background: #f1efef;
+    color: rgb(0, 0, 0);
+}
+
+.dark-mode .header {
+    background: #ffffff;
+}
+
+.dark-mode .header-title h1 {
+    color: rgb(0, 0, 0);
+}
+
+.dark-mode .theme-toggle {
+    background: #000000;
+    color: white;
+}
+
+.dark-mode .content {
+    background: #ffffff;
+}
+
+.dark-mode .sidebar {
+    background: #ffffff;
+}
+
+.dark-mode .sidebar-footer p {
+    color: #000000;
+}
+
+.logo-light {
+    display: none;
+}
+
+.dark-mode .logo-dark {
+    display: block;
+}
+
+.dark-mode .logo-light {
+    display: none;
+}
+
+body:not(.dark-mode) .logo-dark {
+    display: none;
+}
+
+body:not(.dark-mode) .logo-light {
+    display: block;
+}
